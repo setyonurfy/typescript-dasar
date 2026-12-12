@@ -1,0 +1,1 @@
+{"version":3,"file":"hello.test.js","sourceRoot":"","sources":["../../tests/hello.test.ts"],"names":[],"mappings":"AAAA,QAAQ,CAAC,MAAM,EAAE;IACf,EAAE,CAAC,mBAAmB,EAAE;QACtB,MAAM,IAAI,GAAG,OAAO,CAAC;QACrB,MAAM,CAAC,IAAI,CAAC,CAAC,IAAI,CAAC,OAAO,CAAC,CAAC;IAC7B,CAAC,CAAC,CAAC;AACL,CAAC,CAAC,CAAC"}

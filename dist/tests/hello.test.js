@@ -5,4 +5,3 @@ describe("helo", function () {
     });
 });
 export {};
-//# sourceMappingURL=hello.test.js.map

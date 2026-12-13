@@ -6,7 +6,7 @@ describe("array", function () {
         console.info(angka);
         // tidak bisa di ubah
         const read = ["x", "y", "z"];
-        read[0] = "a";
+        // read[0] = "a";
         console.info(read);
     });
 });

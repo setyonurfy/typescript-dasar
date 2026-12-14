@@ -50,5 +50,15 @@ describe('function', () => {
         expect(c('balmon')).toBe('BALMON');
         expect(c(5)).toBe(50);
     });
+    it('function as parameter', () => {
+        const hello = (name, callback) => {
+            return `hello ${callback(name)}`;
+        };
+        const toUpper = (name) => {
+            return name.toUpperCase();
+        };
+        expect(hello('bang', toUpper)).toBe('hello BANG');
+        expect(hello('pak', (name) => name.toUpperCase())).toBe('hello PAK');
+    });
 });
 export {};
